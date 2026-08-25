@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local LLM Chat</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="chat-container">
+    <header>
+      <h1>Local LLM Chat</h1>
+      <span class="model-badge">{{ model }}</span>
+      <button id="reset-btn" title="Clear conversation">Reset</button>
+    </header>
+
+    <div id="messages" class="messages"></div>
+
+    <form id="chat-form">
+      <textarea id="user-input" placeholder="Type a message..." rows="1" required></textarea>
+      <button type="submit" id="send-btn">Send</button>
+    </form>
+  </div>
+
+  <script src="/static/chat.js"></script>
+</body>
+</html>
